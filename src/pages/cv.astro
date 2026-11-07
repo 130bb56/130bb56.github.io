@@ -87,36 +87,24 @@ import BaseLayout from '../layouts/BaseLayout.astro';
             Implemented and optimized Tenstorrent NPU kernels for distributed
             LLM training and inference across pytest validation, Python/C++
             bindings, host runtime, device kernels, and the SFPU's SIMD
-            instructions.
+            instructions
           </li>
           <li>
             Designed and implemented a multicore cumsum kernel based on the
             Sklansky parallel-prefix sum, using NoC multicast and
             inter/intra-core semaphore synchronization, achieving a 110x
-            speedup over the baseline tt-metal kernel.
+            speedup over the baseline tt-metal kernel
           </li>
           <li>
             Diagnosed and fixed a nondeterministic hang in composite
             collective-communication kernels caused by trace replay corrupting
-            L1-resident semaphores (analogous to CUDA Graph replay).
-            <a
-              class="inline-link"
-              href="https://github.com/tenstorrent/tt-metal/pull/40276"
-              rel="noreferrer"
-              target="_blank">#40276</a
-            >
+            L1-resident semaphores (analogous to CUDA Graph replay)
           </li>
           <li>
             Developed a vLLM plugin for Tenstorrent NPUs, enabling end-to-end
             serving of models from a few billion to hundreds of billions of
             parameters, including Qwen3, Llama3, and GPT-OSS, while resolving
-            stability and performance regressions.
-            <a
-              class="inline-link"
-              href="https://github.com/tenstorrent/tt-metal/pull/43692"
-              rel="noreferrer"
-              target="_blank">#43692</a
-            >
+            stability and performance regressions
           </li>
         </ul>
       </article>
@@ -138,7 +126,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
             Built a deterministic end-to-end MLP training pipeline in CUDA/C++
             from scratch without cuBLAS or CUTLASS, achieving up to 8x training
             speedup and 13% lower GPU memory usage compared to the PyTorch
-            baseline.
+            baseline
           </li>
         </ul>
       </article>
@@ -191,8 +179,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </div>
         </div>
         <ul class="cv-bullets">
-          <li>Read and presented research papers in the field of AI Security.</li>
-          <li>Contributed to a joint ML project with Kia Motors.</li>
+          <li>Read and presented research papers in the field of AI Security</li>
+          <li>Contributed to a joint ML project with Kia Motors</li>
         </ul>
       </article>
 
