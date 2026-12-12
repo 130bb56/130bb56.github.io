@@ -1,6 +1,13 @@
 ---
+import { execSync } from 'node:child_process';
 import 'katex/dist/katex.min.css';
 import '../../app/globals.css';
+
+// Date of the last commit, in the commit's own time zone, e.g. "December 12, 2026".
+const lastUpdated = execSync(
+  "git log -1 --date=format:'%B %-d, %Y' --format=%cd",
+  { encoding: 'utf8' },
+).trim();
 
 interface Props {
   title: string;
@@ -127,7 +134,7 @@ const isCurrent = (href: string) => {
       </header>
       <main class="site-main"><slot /></main>
       <footer class="site-footer">
-        <span>© Copyright 2026 Seokhyeon Lee. Last updated: September 22, 2026.</span>
+        <span>© Copyright 2026 Seokhyeon Lee. Last updated: {lastUpdated}.</span>
       </footer>
     </div>
     <script is:inline>
