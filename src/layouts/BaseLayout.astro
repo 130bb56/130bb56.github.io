@@ -11,11 +11,11 @@ const lastUpdated = execSync(
 
 interface Props {
   title: string;
-  description: string;
   currentPath: string;
 }
 
-const { title, description, currentPath } = Astro.props;
+const { title, currentPath } = Astro.props;
+const description = "Seokhyeon Lee's blog";
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const normalizedPath = currentPath.endsWith('/') ? currentPath : `${currentPath}/`;
 const navigation = [
