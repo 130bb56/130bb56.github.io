@@ -2,12 +2,12 @@
 interface Props {
   id: string;
   title: string;
-  description: string;
+  description?: string;
 }
 const { id, title, description } = Astro.props;
 ---
 
 <header class="page-heading">
   <h1 id={id}>{title}</h1>
-  <p>{description}</p>
+  {description && <p>{description}</p>}
 </header>
