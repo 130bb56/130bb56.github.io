@@ -230,15 +230,6 @@ html[data-theme='dark'] .theme-icon-sun {
   display: block;
 }
 
-.page-kicker {
-  margin: 0 0 18px;
-  color: var(--accent-deep);
-  font-size: 12px;
-  font-weight: 500;
-  letter-spacing: 0.065em;
-  text-transform: uppercase;
-}
-
 .home-view h1,
 .page-heading h1 {
   margin: 0;
@@ -1104,15 +1095,6 @@ a {
 
 .home-view {
   max-width: 900px;
-}
-
-.page-kicker {
-  margin: 0 0 12px;
-  color: var(--accent);
-  font-size: 13px;
-  font-weight: 400;
-  letter-spacing: 0;
-  text-transform: none;
 }
 
 .home-view h1,
