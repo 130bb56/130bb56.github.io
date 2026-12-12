@@ -12,10 +12,10 @@ const { title, description, currentPath } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const normalizedPath = currentPath.endsWith('/') ? currentPath : `${currentPath}/`;
 const navigation = [
-  { href: '/', label: 'ABOUT' },
+  { href: '/', label: 'About' },
   { href: '/cv/', label: 'CV' },
-  { href: '/publications/', label: 'PUBLICATIONS' },
-  { href: '/articles/', label: 'ARTICLES' },
+  { href: '/publications/', label: 'Publications' },
+  { href: '/articles/', label: 'Articles' },
 ];
 const isCurrent = (href: string) => {
   if (href === '/') return normalizedPath === '/';
